@@ -1,4 +1,4 @@
-import { isBoolean, IsOptional, IsString, IsBoolean, IsObject } from "class-validator";
+import { IsOptional, IsString, IsBoolean, IsObject } from "class-validator";
 
 export interface CanvasElement {
     id: string;

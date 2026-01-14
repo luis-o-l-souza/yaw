@@ -1,7 +1,7 @@
 import { Module } from "@nestjs/common";
-import { PagesController } from "./controllers/pages.controller";
+import { PagesController } from "./pages.controller";
 import { PrismaModule } from "src/prisma/prisma.module";
-import { PagesService } from "./services/pages.service";
+import { PagesService } from "./pages.service";
 
 @Module(
 {  

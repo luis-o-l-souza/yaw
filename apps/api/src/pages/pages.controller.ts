@@ -1,6 +1,6 @@
 import { Body, Controller, Get, Param, Patch, Post } from "@nestjs/common";
-import { PagesService } from "../services/pages.service";
-import { UpdatePageDto } from "../interfaces/canvas.interface";
+import { PagesService } from "./pages.service";
+import { UpdatePageDto } from "./canvas.interface";
 
 @Controller('pages')
 export class PagesController {

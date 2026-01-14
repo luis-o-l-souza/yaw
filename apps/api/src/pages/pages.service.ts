@@ -1,6 +1,6 @@
 import { Injectable, NotFoundException } from "@nestjs/common";
 import { PrismaService } from "src/prisma/prisma.service";
-import { UpdatePageDto } from "../interfaces/canvas.interface";
+import { UpdatePageDto } from "./canvas.interface";
 
 @Injectable()
 export class PagesService {
